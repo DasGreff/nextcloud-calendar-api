@@ -1,6 +1,7 @@
 blinker==1.9.0
 certifi==2026.10.18
-caldav==3.4.0
+calcaldav==3.6.0
+dav==3.4.0
 charset-normalizer==3.5.2
 Flask==3.1.3
 click==8.5.0
@@ -11,12 +12,12 @@ itsdangerous==2.2.0
 Jinja2==3.1.6
 lxml==6.1.3
 MarkupSafe==3.0.4
-python-dateutil==2.9.0.post0
-pytz==2026.4
+python-dateutil==3.0.0
+pytz==2026.5
 recurring-ical-events==3.8.1
 six==1.17.0
 requests==2.33.0
-tzdata==2026.4
+tzdata==2026.5
 tzlocal==5.4.4
 urllib3==2.8.0
 vobject==0.9.9
